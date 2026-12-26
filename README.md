@@ -5,11 +5,11 @@
 <h3 data-importer="text" align="left">👩‍💻  Sobre Mim</h3>
 
 ###
-**`Programador Full Stack`**
+**`Programador`**
 
-<p data-importer="text" align="left">Natural de Recife, Pernambuco, sou um entusiasta de tecnologia com foco em desenvolvimento Web. Desde que descobri o mundo da programação, tenho me dedicado a aprender e criar soluções que unem funcionalidade e criatividade. Acredito que a tecnologia tem o poder de transformar ideias em realidade, e é isso que me motiva a continuar evoluindo nessa área.
+<p data-importer="text" align="justify">Natural de Recife, Pernambuco, sou um entusiasta de tecnologia com foco em desenvolvimento Web. Desde que descobri o mundo da programação, tenho me dedicado a aprender e criar soluções que unem funcionalidade e criatividade. Acredito que a tecnologia tem o poder de transformar ideias em realidade, e é isso que me motiva a continuar evoluindo nessa área.
 
-Atualmente sou estudante em Análise e Desenvolvimento de Sistemas. Meu objetivo é me tornar um desenvolvedor full-stack, capaz de entregar projetos completos e de alta qualidade. </p>
+Atualmente sou estudante em Análise e Desenvolvimento de Sistemas. Meu objetivo é me tornar um desenvolvedor capaz de entregar projetos completos e de alta qualidade. </p>
 
 ###
 
@@ -21,7 +21,7 @@ Atualmente sou estudante em Análise e Desenvolvimento de Sistemas. Meu objetivo
 
 ###
 
-<h3 data-importer="text" align="left">🛠 Tecnologias e Ferramentas</h3>
+<h3 data-importer="text" align="left">🛠 Tecnologias e Ferramentas :</h3>
 
 ###
 
@@ -44,14 +44,22 @@ Atualmente sou estudante em Análise e Desenvolvimento de Sistemas. Meu objetivo
 
 ###
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
+<h3 data-importer="text" align="left">🔥   Estatísticas :</h3>
 
 ###
 
 <div data-importer="stats" align="center">
   <img src="https://streak-stats.demolab.com?user=MiguelMartins04&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/MiguelMartins04/MiguelMartins04/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="250" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/MiguelMartins04/MiguelMartins04/languages-output/languages.svg?locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=nightowl&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+  <!-- <img src="https://raw.githubusercontent.com/MiguelMartins04/MiguelMartins04/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="250" alt="stats graph"  /> -->
+  <!-- <img src="https://raw.githubusercontent.com/MiguelMartins04/MiguelMartins04/languages-output/languages.svg?locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=nightowl&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div> -->
+
+<!--###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiguelMartins04/MiguelMartins04/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiguelMartins04/MiguelMartins04/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/MiguelMartins04/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture> -->
 
 ###
