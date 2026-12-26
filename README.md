@@ -63,3 +63,6 @@ Atualmente sou estudante em Análise e Desenvolvimento de Sistemas. Meu objetivo
 </picture> -->
 
 ###
+📄 [Baixar currículo (PDF)](https://github.com/user-attachments/files/34912456/CV_CAIO_MIGUEL_MARTINS_ALVES.pdf)
+
+###
